@@ -1,0 +1,16 @@
+:root {
+  --bg: #f9f9fb;
+  --muted: #666;
+}
+
+* { box-sizing:border-box; }
+body {
+  margin:0;
+  font-family: Inter, Roboto, system-ui, -apple-system, "Segoe UI", "Helvetica Neue", Arial;
+  background:var(--bg);
+  color:#222;
+}
+
+main { padding-top: 8px; }
+input, select, textarea { padding:8px; border:1px solid #ddd; border-radius:6px; width:100%; box-sizing:border-box; }
+button { cursor:pointer; }
